@@ -1,0 +1,81 @@
+{
+  "station": "Cedar Creek Intake",
+  "source": "river",
+  "samples": [
+    {
+      "date": "2025-06-01",
+      "ph": 7.1,
+      "turbidity": 45.0,
+      "temperature": 14.0,
+      "alkalinity": 88.0,
+      "hardness": 135.0,
+      "tds": 290,
+      "iron": 0.35,
+      "manganese": 0.07,
+      "color": 20,
+      "toc": 3.8,
+      "coliform_total": 1800,
+      "ecoli": 120
+    },
+    {
+      "date": "2025-06-15",
+      "ph": 7.3,
+      "turbidity": 32.0,
+      "temperature": 17.0,
+      "alkalinity": 95.0,
+      "hardness": 140.0,
+      "tds": 310,
+      "iron": 0.28,
+      "manganese": 0.05,
+      "color": 15,
+      "toc": 3.2,
+      "coliform_total": 1200,
+      "ecoli": 85
+    },
+    {
+      "date": "2025-07-01",
+      "ph": 7.0,
+      "turbidity": 78.0,
+      "temperature": 20.0,
+      "alkalinity": 72.0,
+      "hardness": 125.0,
+      "tds": 260,
+      "iron": 0.55,
+      "manganese": 0.12,
+      "color": 35,
+      "toc": 5.1,
+      "coliform_total": 3500,
+      "ecoli": 280
+    },
+    {
+      "date": "2025-07-15",
+      "ph": 7.4,
+      "turbidity": 22.0,
+      "temperature": 22.0,
+      "alkalinity": 100.0,
+      "hardness": 148.0,
+      "tds": 330,
+      "iron": 0.2,
+      "manganese": 0.04,
+      "color": 12,
+      "toc": 2.9,
+      "coliform_total": 900,
+      "ecoli": 55
+    },
+    {
+      "date": "2025-08-01",
+      "ph": 7.2,
+      "turbidity": 18.0,
+      "temperature": 24.0,
+      "alkalinity": 105.0,
+      "hardness": 155.0,
+      "tds": 340,
+      "iron": 0.18,
+      "manganese": 0.03,
+      "color": 10,
+      "toc": 2.5,
+      "coliform_total": 650,
+      "ecoli": 40
+    }
+  ]
+}

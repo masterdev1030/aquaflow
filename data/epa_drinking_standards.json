@@ -1,0 +1,34 @@
+{
+  "standard": "EPA National Primary/Secondary Drinking Water Regulations",
+  "reference": "40 CFR Part 141/143",
+  "primary_mcl": {
+    "total_coliform": {"value": 0, "unit": "per 100mL", "note": "No more than 5% positive in a month"},
+    "ecoli": {"value": 0, "unit": "per 100mL"},
+    "turbidity": {"value": 1.0, "unit": "NTU", "note": "0.3 NTU in 95% of daily samples"},
+    "fluoride": {"value": 4.0, "unit": "mg/L"},
+    "nitrate": {"value": 10.0, "unit": "mg/L as N"},
+    "arsenic": {"value": 0.010, "unit": "mg/L"},
+    "barium": {"value": 2.0, "unit": "mg/L"},
+    "chromium": {"value": 0.1, "unit": "mg/L"},
+    "lead": {"value": 0.015, "unit": "mg/L", "note": "Action level at 90th percentile"},
+    "copper": {"value": 1.3, "unit": "mg/L", "note": "Action level"},
+    "chlorine_residual_max": {"value": 4.0, "unit": "mg/L", "note": "MRDL"}
+  },
+  "secondary_standards": {
+    "ph_min": 6.5,
+    "ph_max": 8.5,
+    "tds": {"value": 500, "unit": "mg/L"},
+    "iron": {"value": 0.3, "unit": "mg/L"},
+    "manganese": {"value": 0.05, "unit": "mg/L"},
+    "color": {"value": 15, "unit": "Pt-Co"},
+    "odor": {"value": 3, "unit": "TON"},
+    "fluoride_secondary": {"value": 2.0, "unit": "mg/L"},
+    "sulfate": {"value": 250, "unit": "mg/L"},
+    "chloride": {"value": 250, "unit": "mg/L"}
+  },
+  "treatment_technique": {
+    "surface_water_filtration": "Required for all surface water sources",
+    "disinfection": "Required for all public water systems",
+    "enhanced_coagulation": "Required if TOC > 2.0 mg/L and alkalinity source-dependent"
+  }
+}

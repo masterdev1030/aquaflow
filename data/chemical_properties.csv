@@ -1,0 +1,13 @@
+chemical,formula,molecular_weight,density_kg_L,typical_solution_pct,cost_per_kg_usd,ph_effect,primary_use
+aluminum_sulfate,Al2(SO4)3·14H2O,594.35,1.33,48.5,0.35,lowers,coagulation
+ferric_chloride,FeCl3,162.20,1.42,40.0,0.42,lowers,coagulation
+polyaluminum_chloride,Aln(OH)mCl(3n-m),varies,1.20,10.0,0.85,slight_lower,coagulation
+polymer,varies,varies,1.00,0.5,3.50,neutral,flocculation_aid
+lime,Ca(OH)2,74.09,0.50,powder,0.15,raises,ph_adjustment
+soda_ash,Na2CO3,105.99,0.95,powder,0.30,raises,ph_adjustment
+caustic_soda,NaOH,40.00,1.52,50.0,0.55,raises,ph_adjustment
+chlorine_gas,Cl2,70.91,gas,100,0.40,lowers,disinfection
+sodium_hypochlorite,NaOCl,74.44,1.20,12.5,0.25,raises,disinfection
+fluorosilicic_acid,H2SiF6,144.09,1.23,23.0,0.55,lowers,fluoridation
+carbon_dioxide,CO2,44.01,gas,100,0.20,lowers,ph_adjustment
+potassium_permanganate,KMnO4,158.03,2.70,powder,2.80,neutral,oxidation
